@@ -34,7 +34,7 @@ Visit the [GitHub Repository](https://github.com/prabud0401/password-genius.git)
 
 ## Author
 
-Udayasooriyan Prabudeva
+[Prabudeva Udayasooriyan](https://prabud0401.github.io/)
 
 ---
 
